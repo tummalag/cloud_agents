@@ -1,6 +1,19 @@
 # cloud_agents
 
-Interactive demos deployed to GitHub Pages.
+Interactive demos deployed to GitHub Pages, plus a 3D-printable desk bot.
+
+## 3D-printable desk bot
+
+A 99.4 mm PLA figurine lives in [`stl/`](stl/). Print `stl/desk-bot.stl`
+standing on its base. Source, preview, and checks:
+
+```bash
+pip install -r scripts/requirements-print.txt
+python3 scripts/generate_desk_bot.py
+python3 scripts/verify_stl.py stl/desk-bot.stl
+```
+
+See [`stl/README.md`](stl/README.md) for dimensions and slicer notes.
 
 ## Live demos
 
